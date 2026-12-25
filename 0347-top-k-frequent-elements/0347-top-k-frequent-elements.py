@@ -9,14 +9,19 @@ class Solution:
                 dic[nums[i]]+=1
         ans = []
         
-        while(k>0):
-            maxf = 0
-            maxn = 0
-            for i in dic:
-                if dic[i]>maxf:
-                    maxf = dic[i]
-                    maxn = i
-            ans.append(maxn)
-            del dic[maxn] 
-            k -= 1
+        bucket = [[] for _ in range(n+1)]
+        for d in dic:
+            fr = dic[d]
+            bucket[fr].append(d)
+        for i in range(n,0,-1):
+            
+            for num in bucket[i]:
+                if k == 0:
+                    break
+                ans.append(num)
+                k -= 1
+
+            if k == 0:
+                break    
+                
         return ans
