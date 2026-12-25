@@ -17,6 +17,6 @@ class Solution:
                     maxf = dic[i]
                     maxn = i
             ans.append(maxn)
-            dic[maxn] = 0
+            del dic[maxn] 
             k -= 1
         return ans
