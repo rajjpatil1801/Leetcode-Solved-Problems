@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0209-minimum-size-subarray-sum](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0217-contains-duplicate) |
+| [0347-top-k-frequent-elements](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0485-max-consecutive-ones) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0628-maximum-product-of-three-numbers) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0049-group-anagrams) |
 | [0217-contains-duplicate](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0383-ransom-note) |
 | [0705-design-hashset](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0705-design-hashset) |
@@ -79,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0881-boats-to-save-people](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0881-boats-to-save-people) |
@@ -110,10 +113,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0347-top-k-frequent-elements) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Counting
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0383-ransom-note) |
 ## Greedy
 |  |
@@ -156,4 +161,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
