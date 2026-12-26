@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3842-toggle-light-bulbs](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0383-ransom-note) |
 | [0705-design-hashset](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0705-design-hashset) |
 | [0771-jewels-and-stones](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0771-jewels-and-stones) |
+| [3842-toggle-light-bulbs](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -88,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [3842-toggle-light-bulbs](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/3842-toggle-light-bulbs) |
 ## Design
 |  |
 | ------- |
@@ -175,4 +178,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0347-top-k-frequent-elements) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
