@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0349-intersection-of-two-arrays) |
 | [1004-max-consecutive-ones-iii](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/1004-max-consecutive-ones-iii) |
 ## Sorting
@@ -186,4 +187,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/3842-toggle-light-bulbs) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
