@@ -7,7 +7,7 @@ class Solution:
             return n
         low = 1
         high = n
-        ans = False
+        
         while(low<high):
             mid = low + (high-low)//2
             if(isBadVersion(mid)==True):
