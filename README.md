@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0383-ransom-note) |
 | [0705-design-hashset](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0705-design-hashset) |
 | [0771-jewels-and-stones](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0771-jewels-and-stones) |
+| [1796-second-largest-digit-in-a-string](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0383-ransom-note) |
 | [0771-jewels-and-stones](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/0771-jewels-and-stones) |
+| [1796-second-largest-digit-in-a-string](https://github.com/rajjpatil1801/Leetcode-Solved-Problems/tree/master/1796-second-largest-digit-in-a-string) |
 ## Sliding Window
 |  |
 | ------- |
